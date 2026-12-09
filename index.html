@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>메타인지 코치</title>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js"></script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="page">
+  <header class="mast">
+    <button class="brand" type="button" data-view="home"><svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="7" width="22" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="9" y="8" width="8" height="8" fill="var(--mark)"/><rect x="16" y="4" width="2" height="16" rx="1" fill="var(--pen)"/><rect x="8" y="4" width="2" height="16" rx="1" fill="var(--grade)"/></svg>메타인지 코치</button>
+    <nav class="nav" aria-label="주요 화면">
+      <button type="button" data-view="home">학습</button>
+      <button type="button" data-view="notes">개념 정리</button>
+      <button type="button" data-view="report">성장 리포트</button>
+    </nav>
+  </header>
+  <main id="main"></main>
+  <footer class="foot"><span id="store-note"></span></footer>
+</div>
+<div id="toast" role="status" hidden></div>
+<script src="js/cmaps.js"></script>
+<script src="js/core.js"></script>
+<script src="js/parts.js"></script>
+<script src="js/views.js"></script>
+</body>
+</html>
